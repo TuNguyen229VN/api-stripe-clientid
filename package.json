@@ -11,7 +11,7 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.22.3",
-    "minimatch": "^11.0.19",
+    "minimatch": "^11.0.33",
     "next": "16.4.5",
     "react": "^18",
     "react-dom": "^18",
